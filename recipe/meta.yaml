@@ -1,4 +1,4 @@
-{% set version = "3.2.2" %}
+{% set version = "3.3.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/tweedie_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tweedie/tweedie_{{ version }}.tar.gz
-  sha256: b85c031e132c6742a67836e4a3dfe90c4d1d8646437a047171ea80d62cf23891
+  sha256: 8491cee9e5d540b921047b3af4f304d06bc6a6ada97fa1583c18330cd7fdfe21
 
 build:
   number: 0
