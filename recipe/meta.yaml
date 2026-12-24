@@ -3,7 +3,7 @@
 
 package:
   name: r-tweedie
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 867430d9b81067a24d9b39d0dc8df88c070ee2adad24cdf7d868216bcd0a26bb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
